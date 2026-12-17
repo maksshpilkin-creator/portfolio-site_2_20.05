@@ -98,6 +98,68 @@
       </div>
     </section>
 
+    <section class="impact section-light" id="impact" data-nav-section="portfolio" aria-labelledby="impact-title">
+      <div class="container-brand">
+        <div class="impact__head">
+          <div>
+            <span class="section-kicker" data-i18n="impactKicker">Детейлинг · Расчётный пример</span>
+            <h2 class="section-title" id="impact-title" data-i18n="impactTitle">От визита до оплаты</h2>
+          </div>
+          <p data-i18n="impactIntro">Сравним 30 дней до и после запуска сайта на условных цифрах. Посмотрите, как меняется выручка при росте посещаемости и почти той же конверсии.</p>
+        </div>
+
+        <div class="impact__panel">
+          <div class="impact__summary">
+            <div role="status" aria-atomic="true">
+              <span data-i18n="impactOrders">Прирост заказов за 30 дней</span>
+              <strong class="impact__total" data-extra-orders>+12</strong>
+              <p><b data-extra-revenue>+86 196 ₽</b> <span data-i18n="impactRevenue">выручки при среднем чеке</span> <span data-average-order>7 183 ₽</span></p>
+            </div>
+            <div class="impact__control" hidden>
+              <label for="traffic-growth">
+                <span data-i18n="impactGrowth">Прирост визитов</span>
+                <b data-growth aria-hidden="true">+43%</b>
+              </label>
+              <input id="traffic-growth" type="range" min="0" max="100" step="1" value="43">
+              <div class="impact__scale" aria-hidden="true"><span>0%</span><span>+100%</span></div>
+            </div>
+          </div>
+
+          <div class="impact__comparison">
+            <table aria-labelledby="impact-title">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="impactStage">За 30 дней</th>
+                  <th scope="col" data-i18n="impactBefore">До</th>
+                  <th scope="col" data-i18n="impactAfter">После</th>
+                  <th scope="col" data-i18n="impactDelta">Рост</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span data-i18n="impactVisits">Визиты на сайт</span><small>100%</small></th>
+                  <td>1 247</td><td>1 783</td><td>+536</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span data-i18n="impactScroll">Долистали до конца</span><small>47%</small></th>
+                  <td>586</td><td>838</td><td>+252</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span data-i18n="impactInquiries">Оставили заявку</span><small>5,4%</small></th>
+                  <td>67</td><td>96</td><td>+29</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span data-i18n="impactPaid">Оплатили услугу</span><small>2,3%</small></th>
+                  <td>29</td><td>41</td><td>+12</td>
+                </tr>
+              </tbody>
+            </table>
+            <p><span data-i18n="impactNote">Проценты в таблице считаем от всех визитов после запуска. Доля оплаченных заявок в этом примере</span> — <span data-paid-share>42,7%</span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="conversion conversion--dark" id="audience">
       <div class="container-brand">
         <div class="section-head section-head--dark" data-reveal>
@@ -274,7 +336,7 @@
   <script type="importmap">
     {
       "imports": {
-        "./data/site-content.js": "./data/site-content.js?v=20261213-laptops"
+        "./data/site-content.js": "./data/site-content.js?v=20261213-laptops-impact"
       }
     }
   </script>

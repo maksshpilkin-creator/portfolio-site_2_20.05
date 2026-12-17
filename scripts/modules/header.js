@@ -43,11 +43,12 @@ function initActiveNav() {
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
-      if (entry.isIntersecting) setActive(entry.target.id);
+      if (entry.isIntersecting) setActive(entry.target.getAttribute('data-nav-section') || entry.target.id);
     });
   }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
 
   sections.forEach((section) => observer.observe(section));
+  document.querySelectorAll('[data-nav-section]').forEach((section) => observer.observe(section));
 }
 
 function initMobileNav() {

@@ -5,6 +5,7 @@ import { bindTelegramLinks, renderNavigation } from '../components/navigation.js
 import { renderPortfolio } from '../components/portfolio-card.js';
 import { renderProcess } from '../components/process-row.js';
 import { renderServices } from '../components/service-card.js';
+import { renderImpact } from '../components/impact.js';
 
 function clearContainer(container) {
   container.replaceChildren();
@@ -87,6 +88,7 @@ export function renderContent(content, locale = 'ru') {
   const budgets = document.querySelector('[data-render="budgets"]');
 
   renderStaticCopy(content, locale);
+  renderImpact(locale);
   bindTelegramLinks(content.telegramUrl);
   if (desktopNav) renderNavigation(desktopNav, content.navigation, 'header__link');
   if (mobileNav) {
